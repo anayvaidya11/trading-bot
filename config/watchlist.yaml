@@ -1,0 +1,14 @@
+# The 10 tickers we track every day.
+# Add or remove symbols here — the rest of the program reads this list at startup.
+
+tickers:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - AMZN
+  - NVDA
+  - META
+  - TSLA
+  - JPM
+  - V
+  - UNH

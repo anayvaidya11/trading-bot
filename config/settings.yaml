@@ -1,0 +1,18 @@
+# General runtime settings for the bot.
+# Change these to control when it runs, which Claude model to use,
+# and how many days of history to pull.
+
+schedule:
+  run_at: "07:00"          # Local time to generate the daily brief
+
+data:
+  price_lookback_days: 30  # How many days of price history to fetch
+  news_lookback_hours: 24  # How far back to search for news articles
+
+claude:
+  model: "claude-opus-4-7" # The Claude model used to write the research brief
+  max_tokens: 4096
+
+output:
+  reports_dir: "data/reports"
+  db_path: "data/trading_bot.db"
